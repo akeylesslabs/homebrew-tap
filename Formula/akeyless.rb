@@ -1,11 +1,11 @@
 class Akeyless < Formula
   desc "Akeyless CLI"
   homepage "https://www.akeyless.io"
-  version "1.157.0"
+  version "1.158.0"
 
   if OS.mac? && Hardware::CPU.intel?
     url "https://download.akeyless.io/Akeyless_Artifacts/MacOS/CLI/akeyless"
-    sha256 "e34d3aa8e2781571a204389267edc14fe9cf29ee587c164f0de0fa4d88265259"
+    sha256 "eff944541c4850cd65a829e7d443f4a880f362cbdee4bd7f162248113fa9985a"
     def install
       bin.install "akeyless"
     end
@@ -13,7 +13,7 @@ class Akeyless < Formula
 
   if OS.mac? && Hardware::CPU.arm?
     url "https://download.akeyless.io/Akeyless_Artifacts/MacOS/CLI/akeyless-arm"
-    sha256 "265355d23b1bf052f0bba5dd4b3c4055b947bce921e4edb5203a30b8823f28ad"
+    sha256 "60ca8164cdcf00535c08a2a9977c9963935cf57924c9c0520fdf30c1bb0e7c73"
     def install
       bin.install "akeyless-arm" => "akeyless"
     end
